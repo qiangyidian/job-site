@@ -98,9 +98,7 @@
   });
 
   /* ---------- copy to clipboard ---------- */
-  const copyButton = document.getElementById("copy-email");
   const demoButton = document.getElementById("copy-demo");
-  const email = "qiangi2@163.com";
 
   const fallbackCopy = (text) => {
     const field = document.createElement("textarea");
@@ -146,7 +144,6 @@
     });
   };
 
-  wireCopy(copyButton, email, "复制邮箱");
   wireCopy(demoButton, "test01@sql2er.local / test01", "复制账号");
 
   /* ---------- footer year ---------- */

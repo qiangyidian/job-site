@@ -67,7 +67,6 @@ DNS 记录已配置：`job.qiangi.top` CNAME → `45.205.22.245`（阿里云云�
 
 - 文案与区块：`index.html`
 - 颜色、字号、间距：`styles.css` 顶部的 `:root` 变量
-- 联系方式：搜索 `qiangi2@163.com`（`index.html` 与 `app.js` 各一处）
 - 截图：替换 `assets/` 下同名文件即可，`data-caption` 控制灯箱说明
 
 ## 数据口径

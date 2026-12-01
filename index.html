@@ -37,8 +37,6 @@
       <a href="#shots">截图</a>
       <a href="#architecture">架构</a>
       <a href="#usage">用量</a>
-      <a href="#more">作品</a>
-      <a href="#contact">联系</a>
     </nav>
     <a class="btn btn-small btn-solid" href="https://sql2er.qiangi.top/login" target="_blank" rel="noopener">在线体验<span aria-hidden="true">↗</span></a>
   </header>
@@ -60,15 +58,18 @@
         </p>
 
         <div class="demo-access" aria-label="面试官体验账号">
-          <p class="demo-label"><span class="pulse" aria-hidden="true"></span>面试官体验账号</p>
+          <div class="demo-head">
+            <p class="demo-label"><span class="demo-dot" aria-hidden="true"></span>面试官体验账号</p>
+            <button class="demo-copy" type="button" id="copy-demo">
+              <span class="copy-label">复制账号</span>
+            </button>
+          </div>
           <dl class="demo-fields">
-            <div><dt>邮箱</dt><dd>test01@sql2er.local</dd></div>
+            <div class="demo-email"><dt>邮箱</dt><dd>test01@sql2er.local</dd></div>
             <div><dt>密码</dt><dd>test01</dd></div>
             <div><dt>昵称</dt><dd>test01</dd></div>
           </dl>
-          <button class="demo-copy" type="button" id="copy-demo">
-            <span class="copy-label">复制账号</span>
-          </button>
+          <p class="demo-note">无需注册，登录后即可体验完整的源码分析与对话微调。</p>
         </div>
 
         <div class="hero-actions">
@@ -141,6 +142,19 @@
           <span class="stat-label">PostgreSQL 业务表</span>
         </li>
       </ul>
+    </section>
+
+    <!-- USAGE PREVIEW -->
+    <section class="usage-preview" aria-labelledby="usage-preview-title">
+      <div class="usage-preview-head reveal">
+        <p class="eyebrow" id="usage-preview-title">AI 编程 · 过去 12 个月真实用量</p>
+        <p class="usage-preview-meta">2025.10 — 2026.10 · 16.3B Tokens · 点击放大 ↗</p>
+      </div>
+      <figure class="hero-usage reveal">
+        <button type="button" class="usage-shot" data-full="assets/usage.jpg" data-caption="2025.10.13 — 2026.10.16 每日用量热力图" aria-label="放大查看用量热力图">
+          <img src="assets/usage.jpg" alt="过去 53 周的每日 Token 用量热力图，从 2025 年 10 月到 2026 年 10 月" loading="lazy" />
+        </button>
+      </figure>
     </section>
 
     <!-- PROJECT -->
@@ -328,8 +342,8 @@
         <p class="eyebrow">04 / AI 用量</p>
         <h2 id="usage-title">一年 16.3B Tokens<span class="h2-sub">AI 不是演示工具，是我真实的工程搭档。</span></h2>
         <p class="section-lead">
-          下面是我过去 12 个月在 AI 编程上的真实用量。写代码、读文档、做 code review、
-          排查线上问题、补测试，几乎每一天都在发生。我公开这张图，是因为它比任何自述
+          页面上方那张图，是我过去 12 个月在 AI 编程上的真实用量。写代码、读文档、做 code review、
+          排查线上问题、补测试，几乎每一天都在发生。我把它放在首页，是因为它比任何自述
           都更能说明：我能把 AI 工具真正纳入日常交付。
         </p>
       </div>
@@ -357,17 +371,6 @@
         </div>
       </dl>
 
-      <figure class="usage-figure reveal">
-        <button type="button" class="usage-shot" data-full="assets/usage.jpg" data-caption="2025.10.13 — 2026.10.16 每日用量热力图" aria-label="放大查看用量热力图">
-          <img src="assets/usage.jpg" alt="过去 53 周的每日 Token 用量热力图，从 2025 年 10 月到 2026 年 10 月" loading="lazy" />
-        </button>
-        <figcaption>
-          <span>2025.10.13 — 2026.10.16</span>
-          <span>53 周 · 162.76 亿 Token · 11.9 万次请求 · $5,087.97</span>
-          <span class="zoom-hint">点击图片放大 ↗</span>
-        </figcaption>
-      </figure>
-
       <div class="usage-notes">
         <p class="reveal">
           <strong>87.5% 的缓存命中率</strong>不是运气。它通常意味着长会话、稳定的项目上下文和
@@ -380,67 +383,6 @@
       </div>
     </section>
 
-    <!-- MORE WORK -->
-    <section class="section" id="more" aria-labelledby="more-title">
-      <div class="section-head reveal">
-        <p class="eyebrow">05 / 其他作品</p>
-        <h2 id="more-title">还在运行的其他工具<span class="h2-sub">都是自己写、自己部署、自己维护。</span></h2>
-      </div>
-
-      <div class="link-cards">
-        <a class="link-card reveal" href="https://md2pdf.qiangi.top/" target="_blank" rel="noopener">
-          <span class="card-no">01</span>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-          <h3>MD2PDF Web</h3>
-          <p>Markdown 批量转 PDF，保留排版与样式，浏览器内完成主要处理。</p>
-          <span class="card-url">md2pdf.qiangi.top</span>
-        </a>
-        <a class="link-card reveal" href="https://mychat.qiangi.top/" target="_blank" rel="noopener">
-          <span class="card-no">02</span>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-          <h3>MyChat</h3>
-          <p>私有化 AI 对话与知识库，支持文档导入与上下文检索。</p>
-          <span class="card-url">mychat.qiangi.top</span>
-        </a>
-        <a class="link-card reveal" href="https://qiangi.top/" target="_blank" rel="noopener">
-          <span class="card-no">03</span>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-          <h3>qiangi.top</h3>
-          <p>个人项目门户，导航到正在运行的在线工具。</p>
-          <span class="card-url">qiangi.top</span>
-        </a>
-        <a class="link-card reveal" href="https://github.com/qiangyidian" target="_blank" rel="noopener">
-          <span class="card-no">04</span>
-          <span class="card-arrow" aria-hidden="true">↗</span>
-          <h3>GitHub</h3>
-          <p>课程实验、后端练习与开源小工具，欢迎翻仓库。</p>
-          <span class="card-url">@qiangyidian</span>
-        </a>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-inner reveal">
-        <p class="eyebrow">06 / 联系</p>
-        <h2 id="contact-title">聊聊这个项目，<br />或者聊聊你的团队。</h2>
-        <p class="contact-lead">
-          我目前在看全栈 / AI 应用方向的机会。想了解 SQL2ER 的任何一层实现，
-          或者希望我现场演示，都欢迎直接联系。
-        </p>
-        <div class="contact-actions">
-          <a class="btn btn-solid btn-large" href="mailto:qiangi2@163.com">qiangi2@163.com<span aria-hidden="true">↗</span></a>
-          <button class="btn btn-ghost btn-large" type="button" id="copy-email">
-            <span class="copy-label">复制邮箱</span>
-          </button>
-        </div>
-        <p class="contact-alt">
-          也可以直接体验 <a href="https://sql2er.qiangi.top/login" target="_blank" rel="noopener">SQL2ER</a>
-          &nbsp;·&nbsp;
-          <a href="https://github.com/qiangyidian" target="_blank" rel="noopener">GitHub</a>
-        </p>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
