@@ -97,8 +97,9 @@
     if (lastTrigger) lastTrigger.focus({ preventScroll: true });
   });
 
-  /* ---------- copy email ---------- */
+  /* ---------- copy to clipboard ---------- */
   const copyButton = document.getElementById("copy-email");
+  const demoButton = document.getElementById("copy-demo");
   const email = "qiangi2@163.com";
 
   const fallbackCopy = (text) => {
@@ -116,29 +117,37 @@
     }
   };
 
-  if (copyButton) {
-    const label = copyButton.querySelector(".copy-label");
+  const copyText = async (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      fallbackCopy(text);
+    }
+  };
+
+  const wireCopy = (button, text, idleLabel) => {
+    if (!button) return;
+    const label = button.querySelector(".copy-label");
     let timer = null;
 
-    copyButton.addEventListener("click", async () => {
+    button.addEventListener("click", async () => {
       try {
-        if (navigator.clipboard && window.isSecureContext) {
-          await navigator.clipboard.writeText(email);
-        } else {
-          fallbackCopy(email);
-        }
+        await copyText(text);
         label.textContent = "已复制 ✓";
-        copyButton.classList.add("is-copied");
+        button.classList.add("is-copied");
       } catch {
-        label.textContent = email;
+        label.textContent = "复制失败";
       }
       window.clearTimeout(timer);
       timer = window.setTimeout(() => {
-        label.textContent = "复制邮箱";
-        copyButton.classList.remove("is-copied");
+        label.textContent = idleLabel;
+        button.classList.remove("is-copied");
       }, 1800);
     });
-  }
+  };
+
+  wireCopy(copyButton, email, "复制邮箱");
+  wireCopy(demoButton, "test01@sql2er.local / test01", "复制账号");
 
   /* ---------- footer year ---------- */
   const year = document.getElementById("year");

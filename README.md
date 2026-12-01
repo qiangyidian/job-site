@@ -5,6 +5,16 @@
 
 线上地址：<https://job.qiangi.top>
 
+## 面试官体验账号
+
+| 字段 | 值 |
+| --- | --- |
+| 邮箱 | `test01@sql2er.local` |
+| 密码 | `test01` |
+| 昵称 | `test01` |
+
+打开 <https://sql2er.qiangi.top/login>，用以上账号直接登录体验，无需注册。
+
 ## 本地预览
 
 ```bash
