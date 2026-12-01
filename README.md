@@ -40,20 +40,22 @@ python3 -m http.server 8088
 
 ## 部署（GitHub Pages）
 
-1. 在 GitHub 新建仓库 `qiangyidian/job-site`（public），推送本目录。
-2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
-3. 在域名服务商添加 DNS 记录：
+- 仓库：<https://github.com/qiangyidian/job-site>
+- 站点：<https://job.qiangi.top>
+- Pages 使用 GitHub Actions 发布（`.github/workflows/pages.yml`，build + deploy 双 Job），
+  `CNAME` 已设置为 `job.qiangi.top`。
 
-   | 类型 | 主机记录 | 记录值 |
-   | --- | --- | --- |
-   | CNAME | `job` | `qiangyidian.github.io` |
+还差最后一步：在阿里云云解析添加子域记录（不影响现有主站）：
 
-4. 推送 `main` 后自动部署；在 Pages 设置里勾选 **Enforce HTTPS**。
-   证书签发通常需要几分钟到半小时。
+| 类型 | 主机记录 | 记录值 | TTL |
+| --- | --- | --- | --- |
+| CNAME | `job` | `qiangyidian.github.io` | 600 |
 
-> 当前 `qiangi.top` 主站由自己的 VPS 提供服务，`job` 是独立子域，
-> 指向 GitHub Pages 不会影响主站。若更希望跟随主站部署，也可以把本目录
-> rsync 到 `/var/www/job.qiangi.top` 并新增一个 Nginx server 块。
+生效后（`dig job.qiangi.top` 能看到记录），GitHub 会自动签发 HTTPS 证书；
+随后在仓库 **Settings → Pages** 勾选 **Enforce HTTPS**。
+
+> 若更希望跟随主站部署在自己的 VPS 上，也可以把本目录 rsync 到
+> `/var/www/job.qiangi.top` 并新增一个 Nginx server 块。
 
 ## 修改内容
 
