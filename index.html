@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>qiangi · 求职主页 — 全栈 / AI 应用开发</title>
+  <meta name="description" content="qiangi 的求职主页：独立开发的 SQL2ER，把 SQL 与源码变成可读的系统结构图。附真实产品截图、技术架构与过去 12 个月 16.3B Tokens 的 AI 编程用量。" />
+  <meta name="theme-color" content="#f5f3ec" />
+  <meta property="og:title" content="qiangi · 求职主页 — 全栈 / AI 应用开发" />
+  <meta property="og:description" content="SQL2ER：SQL / 源码一键生成 6 类系统结构图，支持对话微调与版本对比。以及一年 16.3B Tokens 的真实工程用量。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://job.qiangi.top/" />
+  <meta property="og:image" content="https://job.qiangi.top/assets/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="qiangi · 求职主页 — 全栈 / AI 应用开发" />
+  <meta name="twitter:description" content="SQL2ER：SQL / 源码一键生成 6 类系统结构图。以及一年 16.3B Tokens 的真实工程用量。" />
+  <meta name="twitter:image" content="https://job.qiangi.top/assets/og-cover.png" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="qiangi 求职主页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M8 8h16v16H8z" stroke="currentColor" stroke-width="1.5"/><path d="M8 16h16M16 8v16" stroke="currentColor" stroke-width="1.5"/><circle cx="23" cy="23" r="4.5" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text">qiangi<em>/ job</em></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#project">项目</a>
+      <a href="#shots">截图</a>
+      <a href="#architecture">架构</a>
+      <a href="#usage">用量</a>
+      <a href="#more">作品</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <a class="btn btn-small btn-solid" href="https://sql2er.qiangi.top/login" target="_blank" rel="noopener">在线体验<span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>2026 · 求职中 · 全栈 / AI 应用开发</p>
+        <h1 id="hero-title">
+          把 SQL 和源码，<br />
+          变成一眼读懂的<br />
+          <span class="mark">系统地图<span class="mark-line" aria-hidden="true"></span></span>
+        </h1>
+        <p class="lead">
+          我是 qiangi。独立完成 SQL2ER —— 一个把 SQL DDL 或项目源码，自动生成
+          ER 图、功能图、用例图、时序图的在线工具。从产品设计、前后端到部署运维，
+          全部由我一个人交付。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="https://sql2er.qiangi.top/login" target="_blank" rel="noopener">打开 SQL2ER<span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="#project">看项目拆解<span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="hero-tags" aria-label="技术关键词">
+          <li>React 19</li>
+          <li>TypeScript</li>
+          <li>FastAPI</li>
+          <li>PostgreSQL</li>
+          <li>LLM 应用</li>
+        </ul>
+      </div>
+
+      <figure class="transform-card reveal" aria-label="SQL 生成 ER 图示意，截图来自真实产品">
+        <div class="transform-head">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="transform-title">sql2er / studio</span>
+          <span class="live"><span class="pulse" aria-hidden="true"></span>live</span>
+        </div>
+        <div class="transform-body">
+          <pre class="code" aria-label="示例 SQL"><code><span class="c-key">CREATE TABLE</span> article (
+  id         <span class="c-type">BIGSERIAL</span> <span class="c-key">PRIMARY KEY</span>,
+  author_id  <span class="c-type">BIGINT</span> <span class="c-key">REFERENCES</span> users(id),
+  title      <span class="c-type">TEXT</span> <span class="c-key">NOT NULL</span>,
+  status     <span class="c-type">TEXT</span> <span class="c-key">DEFAULT</span> <span class="c-str">'draft'</span>
+);</code></pre>
+
+          <div class="transform-link" aria-hidden="true">
+            <span class="link-line"></span>
+            <span class="link-label">AI 解析 · 自动排版</span>
+            <span class="link-line"></span>
+          </div>
+
+          <div class="mini-er" aria-hidden="true">
+            <div class="entity entity-sm">
+              <div class="entity-name">users</div>
+              <div class="entity-field"><span>id</span><i class="pk">PK</i></div>
+              <div class="entity-field"><span>email</span></div>
+            </div>
+            <div class="relation"><span>1</span><i></i><span>N</span></div>
+            <div class="entity">
+              <div class="entity-name">article</div>
+              <div class="entity-field"><span>id</span><i class="pk">PK</i></div>
+              <div class="entity-field"><span>author_id</span><i class="fk">FK</i></div>
+              <div class="entity-field"><span>title</span></div>
+              <div class="entity-field"><span>status</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>真实产品示意 · 复杂图仍支持对话式微调</figcaption>
+      </figure>
+
+      <ul class="stat-strip reveal" aria-label="关键数据">
+        <li>
+          <span class="stat-num">16.3B</span>
+          <span class="stat-label">12 个月 AI Tokens</span>
+        </li>
+        <li>
+          <span class="stat-num">119,272</span>
+          <span class="stat-label">模型请求次数</span>
+        </li>
+        <li>
+          <span class="stat-num">6 类</span>
+          <span class="stat-label">项目结构图自动生成</span>
+        </li>
+        <li>
+          <span class="stat-num">23 张</span>
+          <span class="stat-label">PostgreSQL 业务表</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- PROJECT -->
+    <section class="section" id="project" aria-labelledby="project-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">01 / 主项目</p>
+        <h2 id="project-title">SQL2ER<span class="h2-sub">把数据库与代码，翻译成结构。</span></h2>
+      </div>
+
+      <div class="project-grid">
+        <aside class="project-meta reveal" aria-label="项目信息">
+          <dl>
+            <div><dt>角色</dt><dd>独立开发 · 产品 / 前端 / 后端 / 部署</dd></div>
+            <div><dt>周期</dt><dd>2026.05 — 至今 · 持续迭代</dd></div>
+            <div><dt>场景</dt><dd>教学演示、需求评审、接手陌生项目</dd></div>
+            <div><dt>在线</dt><dd><a href="https://sql2er.qiangi.top/login" target="_blank" rel="noopener">sql2er.qiangi.top ↗</a></dd></div>
+            <div><dt>代码</dt><dd>私有仓库 · 可面试演示</dd></div>
+          </dl>
+          <p class="meta-note">上传的源码在浏览器本地解压，完整项目不会上传服务器。</p>
+        </aside>
+
+        <div class="project-body">
+          <div class="prose reveal">
+            <p class="prose-lead">
+              SQL2ER 是一个面向开发者与教学的在线架构图工作台。粘贴一段 SQL DDL，
+              几秒内得到一张 ER 图；上传一个项目 ZIP，也能从源码里读出功能树、
+              用例关系、调用链与时序，生成 6 类可读、可编辑、可对比的项目图。
+            </p>
+            <p>
+              项目从零搭建为一套完整的 SaaS：三种登录方式（密码、邮箱验证码、微信扫码）、
+              点数账本与充值审批、多模型 AI 网关、管理后台、版本历史与 diff。
+              没有外包，也没有现成模板，每一层都由我独立设计与实现。
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature reveal">
+              <span class="feature-no">01</span>
+              <h3>源码不出本机</h3>
+              <p>ZIP 在浏览器内解压、索引与存储，只上传 AI 需要的片段；完整源码不上服务器。</p>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-no">02</span>
+              <h3>6 类项目图</h3>
+              <p>功能图、用例图、时序图、调用链、模块依赖、业务流程图，每种图有独立版式档案。</p>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-no">03</span>
+              <h3>对话式微调</h3>
+              <p>点选节点即可局部改图，未选中时整图优化；先生成预览，确认后才落版。</p>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-no">04</span>
+              <h3>版本与 Diff</h3>
+              <p>每次有效编辑形成版本，按节点、连线级别对比差异，任意版本可恢复。</p>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-no">05</span>
+              <h3>多模型网关</h3>
+              <p>OpenAI 兼容、Anthropic、Gemini 多供应商路由；全部失败时回退本地启发式拆分。</p>
+            </article>
+            <article class="feature reveal">
+              <span class="feature-no">06</span>
+              <h3>计费与后台</h3>
+              <p>点数账本、充值审核、支付回调幂等、定时对账，管理台可配置模型与视觉自检。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
+    <section class="section section-tight" id="shots" aria-labelledby="shots-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">02 / 产品实拍</p>
+        <h2 id="shots-title">不是概念稿，是能用的产品<span class="h2-sub">点击任意截图可放大查看。</span></h2>
+      </div>
+
+      <div class="gallery">
+        <button class="shot shot-wide reveal" type="button" data-full="assets/case-diagram.webp" data-caption="项目用例图 · 参与者、系统边界与 include/extend 关系">
+          <img src="assets/case-diagram.webp" alt="SQL2ER 项目用例图界面，展示 Codegrove 技术社区系统的参与者与用例关系" loading="lazy" />
+          <span class="shot-cap"><b>项目用例图</b><span>参与者与系统边界自动分层</span><i aria-hidden="true">查看 ↗</i></span>
+        </button>
+        <button class="shot reveal" type="button" data-full="assets/feature-tree.webp" data-caption="项目功能图 · 单根、唯一父级、横向展开的功能树">
+          <img src="assets/feature-tree.webp" alt="SQL2ER 项目功能图界面，横向展开的功能树" loading="lazy" />
+          <span class="shot-cap"><b>项目功能图</b><span>横向功能树自动排版</span><i aria-hidden="true">查看 ↗</i></span>
+        </button>
+        <button class="shot reveal" type="button" data-full="assets/feature-select.webp" data-caption="框选元素 · 选中子图后直接对话微调">
+          <img src="assets/feature-select.webp" alt="SQL2ER 画布中框选多个节点，准备局部微调" loading="lazy" />
+          <span class="shot-cap"><b>框选微调</b><span>选中 7 项，松手确认</span><i aria-hidden="true">查看 ↗</i></span>
+        </button>
+        <button class="shot shot-wide reveal" type="button" data-full="assets/version-diff.webp" data-caption="版本对比 · 新增 13 项、修改 3 项，节点与连线级 diff">
+          <img src="assets/version-diff.webp" alt="SQL2ER 微调前后对比界面，左右并排显示版本差异" loading="lazy" />
+          <span class="shot-cap"><b>版本对比</b><span>16 项改动逐条可回溯</span><i aria-hidden="true">查看 ↗</i></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section class="section" id="architecture" aria-labelledby="arch-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">03 / 技术架构</p>
+        <h2 id="arch-title">一条请求，穿过四层服务<span class="h2-sub">前端、业务 API、AI 网关与模型供应商各自独立。</span></h2>
+      </div>
+
+      <div class="arch reveal" role="img" aria-label="SQL2ER 架构：浏览器 SPA 经 Nginx 到 FastAPI 业务 API，再到 AI 网关与模型供应商；API 连接 PostgreSQL、Redis、RabbitMQ、MinIO">
+        <div class="arch-row arch-main">
+          <div class="node node-front">
+            <span class="node-kicker">client</span>
+            <strong>React 19 SPA</strong>
+            <small>Vite · Tailwind 4<br />IndexedDB · Web Worker</small>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node">
+            <span class="node-kicker">gateway</span>
+            <strong>Nginx</strong>
+            <small>静态资源 · /api 反代</small>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node node-api">
+            <span class="node-kicker">business</span>
+            <strong>FastAPI API</strong>
+            <small>认证 · 计费 · 图表<br />2 workers</small>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node node-ai">
+            <span class="node-kicker">ai</span>
+            <strong>AI Gateway</strong>
+            <small>路由 · 兜底 · 视觉自检</small>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div class="node node-model">
+            <span class="node-kicker">upstream</span>
+            <strong>模型供应商</strong>
+            <small>OpenAI 兼容 · Anthropic · Gemini</small>
+          </div>
+        </div>
+
+        <div class="arch-row arch-sub" aria-hidden="true">
+          <div class="sub-label">数据与中间件</div>
+          <div class="arch-chips">
+            <span>PostgreSQL 23 表</span>
+            <span>Redis 验证码 / 限流</span>
+            <span>RabbitMQ 通知</span>
+            <span>MinIO 对象存储</span>
+            <span>Prometheus + Sentry</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlights">
+        <article class="highlight reveal">
+          <span class="highlight-no">01</span>
+          <h3>版面质量不靠"看起来还行"</h3>
+          <p>
+            ELK layered 在浏览器 Worker 里排版，15 秒超时或超过 400 节点 / 600 条边时，
+            退回确定性的分层网格，而不是一列占位方框。排完再量一次几何：节点重叠、
+            连线穿框、文字溢出、边标签重叠、出边过多，全部计入质量分；视觉自检发现
+            几何问题后自动跑一轮本地修复。
+          </p>
+        </article>
+        <article class="highlight reveal">
+          <span class="highlight-no">02</span>
+          <h3>资金路径先正确，再谈体验</h3>
+          <p>
+            充值订单有完整状态机与数据库 CHECK 约束；下单、账本、支付回调三处幂等键兜底；
+            后台 worker 做结算重试、取消与过期 drain、每 5 分钟对账。多 worker 下的
+            <code>FOR UPDATE SKIP LOCKED</code> 抢占，避免同一笔订单被重复处理。
+          </p>
+        </article>
+        <article class="highlight reveal">
+          <span class="highlight-no">03</span>
+          <h3>把隐私做成默认值</h3>
+          <p>
+            上传源码时只在浏览器本地解压和索引，完整项目不上服务器；access token 只放内存，
+            refresh token 走 HttpOnly + SameSite cookie，轮换并检测重放，异常即吊销整个会话族。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- USAGE -->
+    <section class="section usage" id="usage" aria-labelledby="usage-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">04 / AI 用量</p>
+        <h2 id="usage-title">一年 16.3B Tokens<span class="h2-sub">AI 不是演示工具，是我真实的工程搭档。</span></h2>
+        <p class="section-lead">
+          下面是我过去 12 个月在 AI 编程上的真实用量。写代码、读文档、做 code review、
+          排查线上问题、补测试，几乎每一天都在发生。我公开这张图，是因为它比任何自述
+          都更能说明：我能把 AI 工具真正纳入日常交付。
+        </p>
+      </div>
+
+      <dl class="usage-stats reveal">
+        <div>
+          <dt>真实消耗 Tokens</dt>
+          <dd>16.3<span class="unit">B</span></dd>
+          <small>2025.10 — 2026.10 累计</small>
+        </div>
+        <div>
+          <dt>总请求数</dt>
+          <dd>119,272</dd>
+          <small>约 11.9 万次模型调用</small>
+        </div>
+        <div>
+          <dt>总成本</dt>
+          <dd>$5,087<span class="unit">.97</span></dd>
+          <small>折合每天约 $13.8</small>
+        </div>
+        <div>
+          <dt>缓存命中率</dt>
+          <dd>87.5<span class="unit">%</span></dd>
+          <small>提示缓存复用</small>
+        </div>
+      </dl>
+
+      <figure class="usage-figure reveal">
+        <button type="button" class="usage-shot" data-full="assets/usage.jpg" data-caption="2025.10.13 — 2026.10.16 每日用量热力图" aria-label="放大查看用量热力图">
+          <img src="assets/usage.jpg" alt="过去 53 周的每日 Token 用量热力图，从 2025 年 10 月到 2026 年 10 月" loading="lazy" />
+        </button>
+        <figcaption>
+          <span>2025.10.13 — 2026.10.16</span>
+          <span>53 周 · 162.76 亿 Token · 11.9 万次请求 · $5,087.97</span>
+          <span class="zoom-hint">点击图片放大 ↗</span>
+        </figcaption>
+      </figure>
+
+      <div class="usage-notes">
+        <p class="reveal">
+          <strong>87.5% 的缓存命中率</strong>不是运气。它通常意味着长会话、稳定的项目上下文和
+          可复用的提示结构——这本身就是工程能力的一部分。
+        </p>
+        <p class="reveal">
+          用 AI 写完一个功能不难，难的是让它<strong>稳定地</strong>产出一个可以部署、
+          可以计费、可以回滚的系统。SQL2ER 就是我对这件事的回答。
+        </p>
+      </div>
+    </section>
+
+    <!-- MORE WORK -->
+    <section class="section" id="more" aria-labelledby="more-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">05 / 其他作品</p>
+        <h2 id="more-title">还在运行的其他工具<span class="h2-sub">都是自己写、自己部署、自己维护。</span></h2>
+      </div>
+
+      <div class="link-cards">
+        <a class="link-card reveal" href="https://md2pdf.qiangi.top/" target="_blank" rel="noopener">
+          <span class="card-no">01</span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+          <h3>MD2PDF Web</h3>
+          <p>Markdown 批量转 PDF，保留排版与样式，浏览器内完成主要处理。</p>
+          <span class="card-url">md2pdf.qiangi.top</span>
+        </a>
+        <a class="link-card reveal" href="https://mychat.qiangi.top/" target="_blank" rel="noopener">
+          <span class="card-no">02</span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+          <h3>MyChat</h3>
+          <p>私有化 AI 对话与知识库，支持文档导入与上下文检索。</p>
+          <span class="card-url">mychat.qiangi.top</span>
+        </a>
+        <a class="link-card reveal" href="https://qiangi.top/" target="_blank" rel="noopener">
+          <span class="card-no">03</span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+          <h3>qiangi.top</h3>
+          <p>个人项目门户，导航到正在运行的在线工具。</p>
+          <span class="card-url">qiangi.top</span>
+        </a>
+        <a class="link-card reveal" href="https://github.com/qiangyidian" target="_blank" rel="noopener">
+          <span class="card-no">04</span>
+          <span class="card-arrow" aria-hidden="true">↗</span>
+          <h3>GitHub</h3>
+          <p>课程实验、后端练习与开源小工具，欢迎翻仓库。</p>
+          <span class="card-url">@qiangyidian</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">06 / 联系</p>
+        <h2 id="contact-title">聊聊这个项目，<br />或者聊聊你的团队。</h2>
+        <p class="contact-lead">
+          我目前在看全栈 / AI 应用方向的机会。想了解 SQL2ER 的任何一层实现，
+          或者希望我现场演示，都欢迎直接联系。
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-solid btn-large" href="mailto:qiangi2@163.com">qiangi2@163.com<span aria-hidden="true">↗</span></a>
+          <button class="btn btn-ghost btn-large" type="button" id="copy-email">
+            <span class="copy-label">复制邮箱</span>
+          </button>
+        </div>
+        <p class="contact-alt">
+          也可以直接体验 <a href="https://sql2er.qiangi.top/login" target="_blank" rel="noopener">SQL2ER</a>
+          &nbsp;·&nbsp;
+          <a href="https://github.com/qiangyidian" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> qiangi · 求职主页</p>
+    <p class="footer-meta">独立设计与开发 · <a href="https://job.qiangi.top">job.qiangi.top</a> · <a href="#top">回到顶部 ↑</a></p>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="查看大图">
+    <div class="lightbox-bar">
+      <p id="lightbox-caption"></p>
+      <button type="button" id="lightbox-close" aria-label="关闭大图">关闭 ✕</button>
+    </div>
+    <img id="lightbox-img" alt="" />
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
