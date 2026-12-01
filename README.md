@@ -38,24 +38,30 @@ python3 -m http.server 8088
 └── .github/workflows/pages.yml
 ```
 
-## 部署（GitHub Pages）
+## 部署（VPS）
 
-- 仓库：<https://github.com/qiangyidian/job-site>
-- 站点：<https://job.qiangi.top>
-- Pages 使用 GitHub Actions 发布（`.github/workflows/pages.yml`，build + deploy 双 Job），
-  `CNAME` 已设置为 `job.qiangi.top`。
+线上由自己的 VPS 提供，与 `qiangi.top` 主站一致：
 
-还差最后一步：在阿里云云解析添加子域记录（不影响现有主站）：
+- 地址：<https://job.qiangi.top>
+- 服务器：`45.205.22.245`（Ubuntu + Nginx 1.18 + Certbot）
+- 站点目录：`/var/www/job.qiangi.top`
+- 仓库副本：`/root/job-site`
+- 发布脚本：`/root/deploy-job-site.sh`（git fetch + rsync + chown）
+- 证书：`/etc/letsencrypt/live/job.qiangi.top`，Certbot 自动续期
+- Nginx 配置：`/etc/nginx/sites-available/job.qiangi.top`（80 跳 443、gzip、静态缓存）
 
-| 类型 | 主机记录 | 记录值 | TTL |
-| --- | --- | --- | --- |
-| CNAME | `job` | `qiangyidian.github.io` | 600 |
+更新流程：
 
-生效后（`dig job.qiangi.top` 能看到记录），GitHub 会自动签发 HTTPS 证书；
-随后在仓库 **Settings → Pages** 勾选 **Enforce HTTPS**。
+```bash
+ssh root@45.205.22.245
+/root/deploy-job-site.sh
+```
 
-> 若更希望跟随主站部署在自己的 VPS 上，也可以把本目录 rsync 到
-> `/var/www/job.qiangi.top` 并新增一个 Nginx server 块。
+DNS 记录已配置：`job.qiangi.top` CNAME → `45.205.22.245`（阿里云云解析）。
+
+> 仓库里的 GitHub Pages 工作流仍保留，用作构建/预览；`job.qiangi.top`
+> 的流量现在由 VPS 提供。若需要「push 即自动发布」，可以在服务器上加一个
+> systemd timer 定时执行 `/root/deploy-job-site.sh`，或改为 SSH deploy key。
 
 ## 修改内容
 
