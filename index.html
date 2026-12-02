@@ -246,7 +246,7 @@
 
       <div class="flow-head reveal">
         <h3>一次微调的完整过程</h3>
-        <p>生成 → 选中 6 个功能点对话微调 → 版本对比，23 项改动逐条可回溯。</p>
+        <p>编辑是可视化的：框住要改的位置，只对选中区域微调。生成 → 框选 → 微调 → 版本对比，23 项改动逐条可回溯。</p>
       </div>
 
       <div class="flow-steps">
@@ -258,10 +258,18 @@
             <i class="step-arrow" aria-hidden="true">↗</i>
           </span>
         </button>
+        <button class="flow-step reveal" type="button" data-full="assets/step-select.webp" data-caption="可视化框选 · 框住需要编辑的区域，已选 18 项，松手确认">
+          <img src="assets/step-select.webp" alt="SQL2ER 画布中用橙色虚线框选互动与收藏子树，右下角提示已选 18 项" loading="lazy" />
+          <span class="flow-step-caption">
+            <span class="step-no">02</span>
+            <span class="step-text"><b>可视化框选</b><small>框住指定区域 · 已选 18 项</small></span>
+            <i class="step-arrow" aria-hidden="true">↗</i>
+          </span>
+        </button>
         <button class="flow-step reveal" type="button" data-full="assets/step-refine.webp" data-caption="对话微调 · 为选中的功能点补充子功能，生成版本 #2（+12 / -11）">
           <img src="assets/step-refine.webp" alt="SQL2ER 微调后的项目功能图，右侧显示本次改动 +12 / -11 和版本 #2" loading="lazy" />
           <span class="flow-step-caption">
-            <span class="step-no">02</span>
+            <span class="step-no">03</span>
             <span class="step-text"><b>对话微调</b><small>补全子功能 · 版本 #2（+12 / -11）</small></span>
             <i class="step-arrow" aria-hidden="true">↗</i>
           </span>
@@ -269,7 +277,7 @@
         <button class="flow-step reveal" type="button" data-full="assets/step-diff.webp" data-caption="版本对比 · 左右并排查看两个版本的节点与连线差异，共 23 项改动">
           <img src="assets/step-diff.webp" alt="SQL2ER 版本对比弹窗，左右并排显示初始版本与微调后的版本差异" loading="lazy" />
           <span class="flow-step-caption">
-            <span class="step-no">03</span>
+            <span class="step-no">04</span>
             <span class="step-text"><b>版本对比</b><small>节点与连线级 diff · 23 项改动</small></span>
             <i class="step-arrow" aria-hidden="true">↗</i>
           </span>
