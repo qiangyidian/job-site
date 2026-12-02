@@ -234,7 +234,7 @@
       </div>
 
       <div class="gallery">
-        <button class="shot shot-wide reveal" type="button" data-full="assets/case-diagram.webp" data-caption="项目用例图 · 参与者、系统边界与 include/extend 关系">
+        <button class="shot reveal" type="button" data-full="assets/case-diagram.webp" data-caption="项目用例图 · 参与者、系统边界与 include/extend 关系">
           <img src="assets/case-diagram.webp" alt="SQL2ER 项目用例图界面，展示 Codegrove 技术社区系统的参与者与用例关系" loading="lazy" />
           <span class="shot-cap"><b>项目用例图</b><span>参与者与系统边界自动分层</span><i aria-hidden="true">查看 ↗</i></span>
         </button>
@@ -242,13 +242,37 @@
           <img src="assets/feature-tree.webp" alt="SQL2ER 项目功能图界面，横向展开的功能树" loading="lazy" />
           <span class="shot-cap"><b>项目功能图</b><span>横向功能树自动排版</span><i aria-hidden="true">查看 ↗</i></span>
         </button>
-        <button class="shot reveal" type="button" data-full="assets/feature-select.webp" data-caption="框选元素 · 选中子图后直接对话微调">
-          <img src="assets/feature-select.webp" alt="SQL2ER 画布中框选多个节点，准备局部微调" loading="lazy" />
-          <span class="shot-cap"><b>框选微调</b><span>选中 7 项，松手确认</span><i aria-hidden="true">查看 ↗</i></span>
+      </div>
+
+      <div class="flow-head reveal">
+        <h3>一次微调的完整过程</h3>
+        <p>生成 → 选中 6 个功能点对话微调 → 版本对比，23 项改动逐条可回溯。</p>
+      </div>
+
+      <div class="flow-steps">
+        <button class="flow-step reveal" type="button" data-full="assets/step-generate.webp" data-caption="初始生成 · AI 从源码生成项目功能图，选中 6 个功能点准备微调">
+          <img src="assets/step-generate.webp" alt="SQL2ER 初始生成的项目功能图，画布中选中了 6 个功能节点" loading="lazy" />
+          <span class="flow-step-caption">
+            <span class="step-no">01</span>
+            <span class="step-text"><b>初始生成</b><small>AI 从源码生成功能树 · 版本 #1</small></span>
+            <i class="step-arrow" aria-hidden="true">↗</i>
+          </span>
         </button>
-        <button class="shot shot-wide reveal" type="button" data-full="assets/version-diff.webp" data-caption="版本对比 · 新增 13 项、修改 3 项，节点与连线级 diff">
-          <img src="assets/version-diff.webp" alt="SQL2ER 微调前后对比界面，左右并排显示版本差异" loading="lazy" />
-          <span class="shot-cap"><b>版本对比</b><span>16 项改动逐条可回溯</span><i aria-hidden="true">查看 ↗</i></span>
+        <button class="flow-step reveal" type="button" data-full="assets/step-refine.webp" data-caption="对话微调 · 为选中的功能点补充子功能，生成版本 #2（+12 / -11）">
+          <img src="assets/step-refine.webp" alt="SQL2ER 微调后的项目功能图，右侧显示本次改动 +12 / -11 和版本 #2" loading="lazy" />
+          <span class="flow-step-caption">
+            <span class="step-no">02</span>
+            <span class="step-text"><b>对话微调</b><small>补全子功能 · 版本 #2（+12 / -11）</small></span>
+            <i class="step-arrow" aria-hidden="true">↗</i>
+          </span>
+        </button>
+        <button class="flow-step reveal" type="button" data-full="assets/step-diff.webp" data-caption="版本对比 · 左右并排查看两个版本的节点与连线差异，共 23 项改动">
+          <img src="assets/step-diff.webp" alt="SQL2ER 版本对比弹窗，左右并排显示初始版本与微调后的版本差异" loading="lazy" />
+          <span class="flow-step-caption">
+            <span class="step-no">03</span>
+            <span class="step-text"><b>版本对比</b><small>节点与连线级 diff · 23 项改动</small></span>
+            <i class="step-arrow" aria-hidden="true">↗</i>
+          </span>
         </button>
       </div>
     </section>
